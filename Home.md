@@ -11,10 +11,25 @@
 - Started looking into procedural generation
  - http://www-cs-students.stanford.edu/~amitp/gameprog.html
 
-___
-
-* Core Features 09/02
+* Core Features to implement:
  * movement - navigating the dungeon
  * collision detection / physics (acceleration) - not pinging through the walls
  * Artificial Intelligence (AI) - NPC pathfinding
  * Anti-spam?
+
+___
+
+### 16/2/15 - 23/2/15
+  - Created functions to generate the rooms and corridors of the dungeon
+
+![](http://i.imgur.com/eHKSXzX.png)
+![Yes, I know the corner's wonky](http://i.imgur.com/GK5qi6u.png)
+
+
+---
+
+Questions raised:
+
+- How do I generate the map? Rooms connected by corridors, or a corridor with rooms along it.
+- How do I get the corridors to map their shape & rotation properly?
+- How Can Mirrors Be Real If Our Eyes Aren't Real?
