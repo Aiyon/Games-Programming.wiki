@@ -33,3 +33,9 @@ Questions raised:
 - How do I generate the map? Rooms connected by corridors, or a corridor with rooms along it.
 - How do I get the corridors to map their shape & rotation properly?
 - How Can Mirrors Be Real If Our Eyes Aren't Real?
+
+---
+
+23/2 - 09/03
+
+Improved room generation algorithm, created semi-random series of rooms that do not overlap.
