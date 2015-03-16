@@ -7,7 +7,7 @@
 
 ### 09/02/2015
 
-- Settled on concept: Dungeon Crawler / alternatively clone Intrusion 2.
+- Settled on concept: Dungeon Crawler / alternatively clone Intrusion 2 (edit: this may have been a joke).
 - Started looking into procedural generation
  - http://www-cs-students.stanford.edu/~amitp/gameprog.html
 
@@ -25,7 +25,6 @@ ___
 ![](http://i.imgur.com/eHKSXzX.png)
 ![Yes, I know the corner's wonky](http://i.imgur.com/GK5qi6u.png)
 
-
 ---
 
 Questions raised:
@@ -33,6 +32,8 @@ Questions raised:
 - How do I generate the map? Rooms connected by corridors, or a corridor with rooms along it.
 - How do I get the corridors to map their shape & rotation properly?
 - How Can Mirrors Be Real If Our Eyes Aren't Real?
+
+EDIT: Generation method scrapped due to efficiency issues caused by over-complicating layouts.
 
 ---
 
