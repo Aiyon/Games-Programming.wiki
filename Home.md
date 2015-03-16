@@ -39,3 +39,21 @@ Questions raised:
 23/2 - 09/03
 
 Improved room generation algorithm, created semi-random series of rooms that do not overlap.
+
+---
+
+09/03 - 16/03
+
+- Added player
+
+- Finalised RoomGen v1:
+ - Splits map into 3x2 blocks, puts one room in each block (following certain rules for sizing)
+ - Connects adjacent blocks with corridors
+ - Spawns player in top left room
+
+- Enabled player movement
+ - Collisions confirmed to work
+
+- For 23/03:
+ - Create player sprite
+ - Add an "exit" that enables player to exit level
