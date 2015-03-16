@@ -36,13 +36,13 @@ Questions raised:
 
 ---
 
-23/2 - 09/03
+### 23/2 - 09/03
 
 Improved room generation algorithm, created semi-random series of rooms that do not overlap.
 
 ---
 
-09/03 - 16/03
+### 09/03 - 16/03
 
 - Added player
 
