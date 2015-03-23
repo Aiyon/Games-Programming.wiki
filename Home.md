@@ -52,6 +52,8 @@ Improved room generation algorithm, created semi-random series of rooms that do 
  - Connects adjacent blocks with corridors
  - Spawns player in top left room
 
+- Switched from drawing each room/corridor after generating to drawing based on tile values of overall map.
+
 - Enabled player movement
  - Collisions confirmed to work
 
