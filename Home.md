@@ -58,3 +58,17 @@ Improved room generation algorithm, created semi-random series of rooms that do 
 - For 23/03:
  - Create player sprite
  - Add an "exit" that enables player to exit level
+
+---
+
+### 16/03 - 23/03
+
+- Did not create player sprite. Found public domain assets that are suitable.
+- Added exit tile
+ - Placed in a random non-spawn room.
+- Generates new map when player reaches exit
+ - Sets new spawn
+
+- for 30/03:
+ - Start implementing enemies
+ - Start implementing score system
