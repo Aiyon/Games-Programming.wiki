@@ -73,4 +73,37 @@ Improved room generation algorithm, created semi-random series of rooms that do 
 
 - for 30/03:
  - Start implementing enemies
- - Start implementing score system
+ - Start implementing stats/combat
+
+---
+
+### 23/03 - 31/03
+
+Since it's Easter and I have more free time, I thought I'd take the time to actually write these last couple weekly(ish) updates out in full, rather than in bullet points.
+
+The first thing I worked on was adding enemies. Originally, I planned to have them represented purely through the tile map, using various values to represent the different enemy types. 
+
+The main reason I didn't continue with this idea was because I found myself creating a new class to handle all the functions anyway, so it made sense to have a separate class, and read them in as objects.
+
+Generating their positions turned out to be amusingly convoluted. The instantiation function is called through the room they spawn from, which is in turn part of the map generation class. Then I had to return the list of enemies from the map generation to the main game class so I can have the player interact with them. If I get time after I've implemented all the feature I intend to, I'll go back and maybe try and tidy this up a little.
+
+Once I'd got enemies added, I added a basic chase function, that simply uses a less-than/more-than check with the x and y axis. I may replace this with A* pathfinding, but from my experience with the style of roguelike I'm trying to emulate, making the enemies _too_ smart is actually likely to be an issue rather than an improvement. If I don't replace the chase function, I will still most likely add different behaviours to enemies, such as supports that try to hide behind other creatures and attack from range.
+
+Combat started out incredibly basic. The player had 3 lives. If the player moved onto a tile containing an enemy, the enemy died. If an enemy moved onto the player's tile, the player lost a life and the enemy died. While functional, combat is a significant part of roguelikes, so leaving it this basic bothered me. The first step of upgrading was to add stats that affect the outcome of combat, rather than a binary win-lose. I added HP, Attack, and Speed. The default speed of an enemy is 100, which means it costs 100AP for the enemy to perform an action. Whenever the player moves or attacks, all enemies gain 100AP. Attack boils down to how much damage enemies do, with a default of 100 attack as 1 damage. Attack under 100 translates into a % chance to hit for 1 damage.
+
+---
+
+Things to implement:
+
+My next step will probably be to add some sort of visual representation of enemy health, potentially through either representing it on the tile, or  making a healthbar appear above the enemy's head. In addition, I want to add some representation of how much damage you're actually doing, so you can gauge how high the enemy's defense is.
+
+After that, I'm planning on adding items, either through an inventory system, or just pick-and-equip stat changers (a la binding of isaac).
+
+---
+
+N.B - How the 'versions' work.
+
+Version = 0.X.Y
+
+Y increased each time I worked on the project, minor changes or additions.
+X represents when a significant change is made, e.g. 0.2 is when I switched the generation method.
