@@ -79,7 +79,7 @@ Improved room generation algorithm, created semi-random series of rooms that do 
 
 ### 23/03 - 31/03
 
-Since it's Easter and I have more free time, I thought I'd take the time to actually write these last couple weekly(ish) updates out in full, rather than in bullet points.
+Since it's Easter and I have more free time, I decided to write this post out in full, rather than bullet points.
 
 The first thing I worked on was adding enemies. Originally, I planned to have them represented purely through the tile map, using various values to represent the different enemy types. 
 
@@ -107,3 +107,10 @@ Version = 0.X.Y
 
 Y increased each time I worked on the project, minor changes or additions.
 X represents when a significant change is made, e.g. 0.2 is when I switched the generation method.
+
+---
+
+###16/04 - 22/04
+
+- Overhauled Dungeon Generation
+- Uploaded Final Version to GitHub
