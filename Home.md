@@ -114,3 +114,13 @@ X represents when a significant change is made, e.g. 0.2 is when I switched the 
 
 - Overhauled Dungeon Generation
 - Uploaded Final Version to GitHub
+
+---
+
+#Reflection
+
+Looking back over this module, I think it ended up going a lot better than I expected it to. While it took me a while to figure out what I wanted to do, once I settled on how the basics I made steady progress. As a result, I ended up reaching a point where I was satisfied with the game around a month ago. However, I do feel that since then I could have devoted more time to refining some of the existing features or maybe implementing one or two new ones. Also, I should have split my focus earlier on, as I put too much time into this assignment early on, and as such had less time to work on it nearer the deadline due to having more of other assignments to do.
+
+If I'd had more time, I would have probably added more enemy types, implemented map typing (e.g. desert - reduced visibility due to sandstorms) and overhauled the AI, since all 3 would make the game more varied and/or challenging.
+
+Overall, I'm happy with how the game turned out and I will probably keep working on it once term ends, as something for my portfolio.
